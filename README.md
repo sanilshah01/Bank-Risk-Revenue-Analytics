@@ -209,7 +209,8 @@ Provides a high-level view of customer risk, churn, revenue exposure, and overal
 ## 🟥 Page 2 — Credit Risk Intelligence
 
 **Purpose:**
-Analyzes credit risk patterns, loan exposure, and default-related indicators.
+Analyzes credit risk patterns, loan exposure, and default-related indicators
+
 
 **Key Insights:**
 
